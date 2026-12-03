@@ -144,7 +144,7 @@ jobs:
         if: inputs.variant != 'debug'
         id: signing
         uses: ./.github/actions/prepare-android-signing
-        env:
+        
           
 
       - name: Require Android signing
